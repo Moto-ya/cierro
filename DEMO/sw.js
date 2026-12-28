@@ -1,4 +1,4 @@
-const CACHE = 'cierro-demo-0919-1798471500';
+const CACHE = 'cierro-demo-0920-1798475400';
 const ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icono.svg',
   'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',
   'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js',
